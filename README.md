@@ -2,7 +2,7 @@
 
 This repository contains my hands-on practice and learning of Spring Framework concepts.
 
-## 📚 Topics Covered
+##  Topics Covered
 
 ### 🔹 IoC (Inversion of Control)
 
@@ -18,7 +18,7 @@ This repository contains my hands-on practice and learning of Spring Framework c
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 spring/
 ├── ioc/
@@ -27,7 +27,7 @@ spring/
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 
 * Java
 * Spring Boot
@@ -35,15 +35,8 @@ spring/
 
 ---
 
-## ▶️ How to Run
 
-1. Open project in Spring Tool Suite (STS)
-2. Run the main class
-3. Check console output
-
----
-
-## 🎯 Purpose
+##  Purpose
 
 This project is created for:
 
